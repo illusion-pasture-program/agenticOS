@@ -1,0 +1,20 @@
+[package]
+name = "kernel"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bootloader_api = "0.11"
+x86_64 = "0.15"
+uart_16550 = "0.3"
+spin = { version = "0.9", features = ["lazy"] }
+pic8259 = "0.11"
+pc-keyboard = "0.7"
+linked_list_allocator = "0.10"
+font8x8 = { version = "0.3", default-features = false, features = ["unicode"] }
+virtio-drivers = "0.7"
+smoltcp = { version = "0.11", default-features = false, features = ["medium-ethernet", "proto-ipv4", "socket-tcp", "socket-dhcpv4", "socket-udp", "alloc", "log"] }
+log = "0.4"
+embedded-tls = { version = "0.17", default-features = false }
+embedded-io = "0.6"
+rand_core = { version = "0.6", default-features = false }
